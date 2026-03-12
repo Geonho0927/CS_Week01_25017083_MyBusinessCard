@@ -1,9 +1,9 @@
-<img width="833" height="521" alt="image" src="https://github.com/user-attachments/assets/e17b34b9-f239-4089-9f16-27f44cc5bb14" /># 1주차과제: 나만의디지털명함제작기
+# 1주차과제: 나만의디지털명함제작기
 -이름: 최건호(25017083)
 
 -핵심기능: 배경색랜덤변경, 깃허브주소연결
 ## 실행화면
-![Uploading 스크린샷 2026-03-12 145513.png…]()
+<img width="833" height="521" alt="image" src="https://github.com/user-attachments/assets/e17b34b9-f239-4089-9f16-27f44cc5bb14" />
 
-
-## 구현시어려웠던점-버튼클릭시랜덤색상을만드는코드를이해하는것이조금어려웠지만, RGB 개념을공부하며해결했습니다.
+## 구현시어려웠던점
+-버튼클릭시랜덤색상을만드는코드를이해하는것이조금어려웠지만, RGB 개념을공부하며해결했습니다.
